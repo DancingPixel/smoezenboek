@@ -1,6 +1,6 @@
 <nav class="navbar navbar-expand-sm navbar-dark">
   <div class="container-fluid">
-    <a class="navbar-brand" href="index.php"><h3>Smoezenboek</h3></a>
+    <a class="navbar-brand" href="index.php"><h2>Smoezenboek</h2></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
       <span class="navbar-toggler-icon"></span>
     </button>
