@@ -49,3 +49,33 @@ body, html{
   background-color: rgb(43, 43, 43);
   border-radius: 15px;
 }
+
+.btn{
+  background-color: rgb(43, 43, 43);
+  border:3px solid rgb(255, 230, 0);
+}
+
+.btn:hover{
+  background-color: rgb(255, 230, 0);
+  border:3px solid rgb(43, 43, 43);
+  color: rgb(43, 43, 43);
+}
+
+.categorie-knop.show {
+  background-color: #5a5a5a;
+  border-color: #5a5a5a;
+}
+
+.dropdown-item:{
+  color: rgb(255, 255, 255);
+  background-color: rgb(43, 43, 43);
+}
+
+.dropdown-menu{
+  background-color: rgb(43, 43, 43);
+}
+
+.dropdown-item{
+  background-color: rgb(43, 43, 43);
+  color: rgb(255, 255, 255);
+}
