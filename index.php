@@ -18,6 +18,8 @@
 <div class="menubalk">
     <?php include("content/menubalk.php") ?>
 </div>
+
+<div class="container-index">
     <?php
        if(isset($_GET["pagina"])){
        $paginanaam = $_GET["pagina"];}
@@ -36,7 +38,7 @@
     else
         {include("content/home.php");}
     ?>
-
+</div>
 </body>
 </html>
 
