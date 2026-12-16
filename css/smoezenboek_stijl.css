@@ -45,7 +45,7 @@ body, html{
 
 .home-top3{
   padding: 20px 20px 20px 20px;
-  border:3px solid rgb(46, 46, 46);
+  border:3px solid rgb(43, 43, 43);
   background-color: rgb(43, 43, 43);
   border-radius: 15px;
 }
@@ -58,12 +58,16 @@ body, html{
 .btn:hover{
   background-color: rgb(255, 230, 0);
   border:3px solid rgb(43, 43, 43);
-  color: rgb(43, 43, 43);
+  color: rgb(0, 0, 0);
 }
 
-.categorie-knop.show {
-  background-color: #5a5a5a;
-  border-color: #5a5a5a;
+.btn-primary.dropdown-toggle.show,
+.btn-primary.dropdown-toggle:focus,
+.btn-primary.dropdown-toggle:active {
+  background-color: #ffe600;
+  border-color: #ffe600;
+  color: #000;
+  box-shadow: none;
 }
 
 .dropdown-item:{

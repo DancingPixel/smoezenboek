@@ -35,6 +35,19 @@
 
     elseif($paginanaam == "disclaimer")
         {include("content/disclaimer.php");}
+
+    elseif($paginanaam == "verkeer_en_vervoer")
+        {include("content/verkeer_en_vervoer.php");}
+    
+    elseif($paginanaam == "ziekte_en_ongemak")
+        {include("content/ziekte_en_ongemak.php");}
+
+    elseif($paginanaam == "familie_en_huisdieren")
+        {include("content/familie_en_huisdieren.php");}
+
+    elseif($paginanaam == "creatief_en_ongeloofwaardig")
+        {include("content/creatief_en_ongeloofwaardig.php");}
+
     else
         {include("content/home.php");}
     ?>
